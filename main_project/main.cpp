@@ -1,11 +1,12 @@
 #include <iostream>
 
+using namespace std;
+
 int main()
 {
-    /*Вариант 6
-    Роза ветров
-    Левошкин Евгений
-    */
-    std::cout << "Вариант 6: Роза ветров\n";
+    cout << "Laboratory work #8. GIT\n";
+    cout << "Variant #6. Rose winds\n";
+    cout << "Author: Levoshkin Evgeniy\n";
+    cout << "Group: 25ISIT1d\n";
     return 0;
 }
