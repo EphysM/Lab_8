@@ -11,3 +11,9 @@ struct direction {
 struct speed {
 	double speed;
 };
+
+struct wind {
+	date DATE;
+	direction DIR;
+	speed SPEED;
+};
