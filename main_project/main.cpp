@@ -7,8 +7,11 @@ using namespace std;
 #include "structs.h"
 #include "file_reader.h"
 
+using namespace std;
+
 int main()
 {
+<<<<<<< HEAD
     //setlocale(LC_ALL, "Russian");
     cout << "Лабораторная работа №8. GIT\n";
     cout << "Вариант №6. Роза ветров\n";
@@ -51,5 +54,11 @@ int main()
         cout << error << '\n';
     }
 
+=======
+    cout << "Laboratory work #8. GIT\n";
+    cout << "Variant #6. Rose winds\n";
+    cout << "Author: Levoshkin Evgeniy\n";
+    cout << "Group: 25ISIT1d\n";
+>>>>>>> data
     return 0;
 }
