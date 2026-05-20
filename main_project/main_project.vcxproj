@@ -143,6 +143,7 @@
     <ClCompile Include="file_reader.cpp" />
     <ClCompile Include="filter_func.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="processing.cpp" />
     <ClCompile Include="sort_func.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -153,6 +154,7 @@
     <ClInclude Include="constants.h" />
     <ClInclude Include="file_reader.h" />
     <ClInclude Include="filter_func.h" />
+    <ClInclude Include="processing.h" />
     <ClInclude Include="sort_func.h" />
     <ClInclude Include="structs.h" />
   </ItemGroup>
