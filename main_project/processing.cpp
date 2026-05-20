@@ -1,8 +1,20 @@
 #include "processing.h"
-#include "structs.h"
 
-double calculateSpeed(wind* array[], int size)
+double calculateAverageSpeed(wind* array[], int size)
 {
-    // Заглушка: возвращаем 0
-    return 0.0;
+    if (array == nullptr || size <= 0)
+    {
+        return 0.0;
+    }
+
+    double sum = 0.0;
+    for (int i = 0; i < size; i++)
+    {
+        if (array[i] != nullptr)
+        {
+            sum += array[i]->SPEED.speed;
+        }
+    }
+
+    return sum / size;
 }
